@@ -1,0 +1,15 @@
+Petrenko;Ivan;2004-03-08;male;ivan@mail.com
+Shevchenko;Olga;2003-10-14;female;olga@mail.com
+Tkachenko;Maria;2005-03-08;female;masha@gmail.com
+Koval;Oleg;2002-12-25;male;oleg@ua.com
+Sydorenko;Daryna;2004-02-14;female;daryna@mail.com
+Lysenko;Andrii;2003-01-01;male;andrii@gmail.com
+Melnyk;Kateryna;2005-03-08;female;katya@mail.com
+Bondar;Taras;2004-10-01;male;taras@mail.com
+Krutko;Sofia;2005-11-03;female;sofia@gmail.com
+Hrytsenko;Artem;2004-07-17;male;artem@ua.com
+Vasylenko;Alisa;2005-02-14;female;alisa@mail.com
+Orlov;Viktor;2002-05-20;male;viktor@gmail.com
+Makarova;Iryna;2003-12-03;female;iryna@mail.com
+Demenko;Pavlo;2005-12-05;male;pasha@ua.com
+Polishchuk;Yulia;2004-12-04;female;yulia@gmail.com
